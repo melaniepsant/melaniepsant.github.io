@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Melanie · Designer Gráfica</title>
+  <meta name="description" content="Portfólio de Melanie, designer gráfica: branding, identidade visual e social media.">
+
+  <!-- Fontes do Google: Pacifico (script) + Fredoka (arredondada).
+       Para trocar, mude o link e as variáveis --fonte-script / --fonte-texto no style.css -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Pacifico&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="pagina">
+
+  <!-- ===================================================
+       COLUNA ESQUERDA: perfil (fica fixa ao rolar no desktop)
+       =================================================== -->
+  <aside class="perfil">
+
+    <!-- Foto em recorte estilo adesivo.
+         ✏️ Troque a foto: substitua o arquivo img/foto-melanie.png (precisa ser PNG com fundo transparente). -->
+    <img class="adesivo" src="img/foto-melanie.png" alt="Melanie tirando uma selfie no espelho">
+
+    <!-- Título estilizado -->
+    <h1 class="titulo">Melanie<span class="titulo__sub">designer gráfica</span></h1>
+
+    <!-- ✏️ Bio curta -->
+    <p class="bio">
+      Oi, eu sou a Mel! Estudo Design Gráfico na Anhembi Morumbi e moro em São Paulo.
+      Crio designs funcionais, criativos e únicos, com um toque pessoal.
+    </p>
+
+    <!-- ✏️ Badges de ferramentas: copie uma linha <li> para adicionar outra -->
+    <ul class="badges">
+      <li>Ai</li>
+      <li>Ps</li>
+      <li>Canva</li>
+      <li>CapCut</li>
+    </ul>
+  </aside>
+
+  <!-- ===================================================
+       COLUNA DIREITA: Bento Grid (3 colunas)
+       Tamanhos:  (sem classe) = 1x1 | card--largo = 2x1 | card--alto = 1x2
+       Cores:     cor-rosa | cor-roxo | cor-claro | cor-branco
+       Para mudar um card de lugar, mude a ordem dos blocos <article>.
+       =================================================== -->
+  <main class="bento">
+
+    <!-- 2x1 · apresentação -->
+    <article class="card card--largo cor-rosa">
+      <h2>Conheça a sua designer</h2>
+      <p>Branding, identidade visual e social media.</p>
+    </article>
+
+    <!-- 1x2 · serviços (✏️ edite a lista) -->
+    <article class="card card--alto cor-claro">
+      <h2>Como posso te ajudar?</h2>
+      <ul class="lista">
+        <li>Identidade visual</li>
+        <li>Social media</li>
+        <li>Papelaria</li>
+        <li>Materiais gráficos</li>
+      </ul>
+    </article>
+
+    <!-- 1x1 · logo (card só de imagem: use a classe card--img) -->
+    <article class="card card--img cor-branco">
+      <img src="img/logo-by-melanie.png" alt="Logo by. Melanie">
+    </article>
+
+    <!-- 1x1 · estrela -->
+    <article class="card card--img cor-roxo">
+      <img src="img/estrela-vinho.png" alt="Estrela rosa sobre fundo vinho">
+    </article>
+
+    <!-- 2x1 · projeto (✏️ pode virar um link: troque <article> por <a class="card ..." href="...">) -->
+    <article class="card card--largo card--img cor-branco">
+      <img class="contida" src="img/pranchetas-portfolio.png" alt="Pranchetas do portfólio no Illustrator">
+      <span class="legenda">Portfólio no Illustrator</span>
+    </article>
+
+    <!-- 1x1 · ilustração -->
+    <article class="card card--img cor-rosa">
+      <img src="img/sol-rosa.png" alt="Sol rosa sobre fundo rosa vibrante">
+    </article>
+
+    <!-- 1x2 · por que design -->
+    <article class="card card--alto cor-roxo">
+      <h2>Por que o Design?</h2>
+      <p>
+        Porque ele vai além de “deixar bonito”: é estratégia, criatividade e solução.
+        É a ferramenta que traduz minha sensibilidade em marcas e ideias que conectam com as pessoas.
+      </p>
+    </article>
+
+    <!-- 2x1 · lettering -->
+    <article class="card card--largo card--img cor-claro">
+      <img src="img/lettering-nie.png" alt="Lettering rosa com estrela">
+      <span class="legenda">Lettering</span>
+    </article>
+
+    <!-- 1x1 · contato por e-mail (✏️ troque o e-mail) -->
+    <article class="card cor-branco">
+      <h2>Vamos criar juntas?</h2>
+      <a class="botao" href="mailto:seuemail@exemplo.com">Me chama</a>
+    </article>
+
+    <!-- 1x1 · Instagram (✏️ troque o link e o @) -->
+    <a class="card cor-rosa" href="https://instagram.com/SEU_USUARIO" target="_blank" rel="noopener">
+      <h2>Instagram</h2>
+      <p>@SEU_USUARIO</p>
+    </a>
+
+  </main>
+</div>
+
+</body>
+</html>
